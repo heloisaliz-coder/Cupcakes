@@ -1,0 +1,76 @@
+/* Configuração geral */
+body{
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #fff4f7;
+}
+
+/* Área principal */
+.finalizado{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 100vh;
+
+    padding: 20px;
+}
+
+/* Caixa */
+.caixa{
+    background-color: white;
+
+    width: 450px;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Título */
+.caixa h1{
+    color: #ff69b4;
+
+    margin-bottom: 20px;
+}
+
+/* Texto */
+.caixa p{
+    color: #666;
+
+    line-height: 1.6;
+}
+
+/* Botão */
+.botao{
+    display: inline-block;
+
+    margin-top: 25px;
+
+    background-color: #ff69b4;
+
+    color: white;
+
+    padding: 14px 28px;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Hover botão */
+.botao:hover{
+    background-color: #ff1493;
+}

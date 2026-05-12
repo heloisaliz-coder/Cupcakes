@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Cupcakes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+
+        <h1>Sweet Cupcakes</h1>
+
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+
+        <div class="banner-content">
+
+            <h2>Os cupcakes mais doces da cidade!</h2>
+
+            <p>
+                Escolha seus sabores favoritos e monte seu pedido.
+            </p>
+
+            <a href="#produtos" class="botao-banner">
+                Escolher Cupcakes
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Lista de sabores -->
+    <section class="sabores">
+
+        <h2>Sabores Disponíveis</h2>
+
+        <ul>
+            <li>Chocolate</li>
+            <li>Morango</li>
+            <li>Oreo</li>
+            <li>Red Velvet</li>
+            <li>Baunilha</li>
+            <li>Banana</li>
+        </ul>
+
+    </section>
+
+    <!-- Produtos -->
+    <section class="produtos" id="produtos">
+
+        <h2>Nossos Cupcakes</h2>
+
+        <div class="container">
+
+            <!-- Chocolate -->
+            <div class="card">
+
+                <img src="imagens/chocolate.jpg" alt="Chocolate">
+
+                <h3>Chocolate</h3>
+
+                <p>Cobertura cremosa de chocolate.</p>
+
+                <p class="preco">R$ 12,00</p>
+
+                <label>Quantidade:</label>
+
+                <input type="number"
+                min="0"
+                max="10"
+                id="chocolate"
+                onchange="calcularTotal()">
+
+            </div>
+
+            <!-- Morango -->
+            <div class="card">
+
+                <img src="imagens/morango.png" alt="Morango">
+
+                <h3>Morango</h3>
+
+                <p>Recheio doce de morango.</p>
+
+                <p class="preco">R$ 14,00</p>
+
+                <label>Quantidade:</label>
+
+                <input type="number"
+                min="0"
+                max="10"
+                id="morango"
+                onchange="calcularTotal()">
+
+            </div>
+
+            <!-- Oreo -->
+            <div class="card">
+
+                <img src="imagens/oreo.jpg" alt="Oreo">
+
+                <h3>Oreo</h3>
+
+                <p>Perfeito para amantes de chocolate.</p>
+
+                <p class="preco">R$ 15,00</p>
+
+                <label>Quantidade:</label>
+
+                <input type="number"
+                min="0"
+                max="10"
+                id="oreo"
+                onchange="calcularTotal()">
+
+            </div>
+
+            <!-- Red Velvet -->
+            <div class="card">
+
+                <img src="imagens/red.jpg" alt="Red Velvet">
+
+                <h3>Red Velvet</h3>
+
+                <p>Massa vermelha com cobertura cremosa.</p>
+
+                <p class="preco">R$ 16,00</p>
+
+                <label>Quantidade:</label>
+
+                <input type="number"
+                min="0"
+                max="10"
+                id="redvelvet"
+                onchange="calcularTotal()">
+
+            </div>
+
+            <!-- Baunilha -->
+            <div class="card">
+
+                <img src="imagens/baunilha.jpg" alt="Baunilha">
+
+                <h3>Baunilha</h3>
+
+                <p>Sabor clássico e delicado.</p>
+
+                <p class="preco">R$ 20,00</p>
+
+                <label>Quantidade:</label>
+
+                <input type="number"
+                min="0"
+                max="10"
+                id="baunilha"
+                onchange="calcularTotal()">
+
+            </div>
+
+            <!-- Banana -->
+            <div class="card">
+
+                <img src="imagens/banana.jpg" alt="Banana">
+
+                <h3>Banana</h3>
+
+                <p>Cupcake macio com sabor de banana.</p>
+
+                <p class="preco">R$ 10,00</p>
+
+                <label>Quantidade:</label>
+
+                <input type="number"
+                min="0"
+                max="10"
+                id="banana"
+                onchange="calcularTotal()">
+
+            </div>
+
+        </div>
+
+        <!-- Total -->
+        <div class="total-box">
+
+            <h2 id="total">
+                Total da compra: R$ 0,00
+            </h2>
+
+        </div>
+
+        <!-- Botão -->
+        <div class="finalizar">
+
+            <a href="comprar.html" class="botao">
+                Finalizar Pedido
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Lista ordenada -->
+    <section class="promocoes">
+
+        <h2>Como Fazer Seu Pedido</h2>
+
+        <ol>
+            <li>Escolha os sabores</li>
+            <li>Selecione as quantidades</li>
+            <li>Clique em finalizar pedido</li>
+            <li>Preencha seus dados</li>
+        </ol>
+
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+
+        <p>Sweet Cupcakes © 2026</p>
+
+        <p>Instagram: @sweetcupcakes</p>
+
+    </footer>
+
+    <!-- Script -->
+    <script>
+
+        function calcularTotal(){
+
+            let chocolate =
+            document.getElementById("chocolate").value * 12 || 0;
+
+            let morango =
+            document.getElementById("morango").value * 14 || 0;
+
+            let oreo =
+            document.getElementById("oreo").value * 15 || 0;
+
+            let redvelvet =
+            document.getElementById("redvelvet").value * 16 || 0;
+
+            let baunilha =
+            document.getElementById("baunilha").value * 20 || 0;
+
+            let banana =
+            document.getElementById("banana").value * 10 || 0;
+
+            let total =
+            chocolate + morango + oreo +
+            redvelvet + baunilha + banana;
+
+            document.getElementById("total").innerHTML =
+            "Total da compra: R$ " + total + ",00";
+        }
+
+    </script>
+
+</body>
+
+</html>
